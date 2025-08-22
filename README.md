@@ -21,7 +21,7 @@ Linear-Regression-From-Scratch/
 ├── notes.md (or notes.pdf)                # Detailed notes
 ├── README.md                              # Project documentation
 ├── requirements.txt                       # Dependencies
-└── examples/ (optional screenshots/graphs)
+└── graphs)
 ```
 
 ---
@@ -29,7 +29,7 @@ Linear-Regression-From-Scratch/
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/Linear-Regression-From-Scratch.git
+   git clone https://github.com/emiljinx-core/linear-regression-from-scratch
    cd Linear-Regression-From-Scratch
    ```
 
@@ -52,10 +52,6 @@ These notes cover both the **mathematical derivation** and the **Python implemen
 
 ---
 
-## 📊 Example Output
-Here’s a sample visualization from the project:
-
-![Regression Line Example](examples/regression_line.png)
 
 ---
 
